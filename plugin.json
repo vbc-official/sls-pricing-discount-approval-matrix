@@ -1,0 +1,17 @@
+{
+  "name": "sls-pricing-discount-approval-matrix",
+  "displayName": "Xây dựng Ma trận chiết khấu và thẩm quyền duyệt giá bán hàng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-pricing-discount-approval-matrix",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xây dựng Ma trận chiết khấu và thẩm quyền duyệt giá bán hàng - Ma trận chiết khấu (Discount Matrix) và quy trình phân cấp thẩm quyền phê duyệt giá | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-pricing-discount-approval-matrix cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-pricing-discount-approval-matrix"
+  ]
+}
